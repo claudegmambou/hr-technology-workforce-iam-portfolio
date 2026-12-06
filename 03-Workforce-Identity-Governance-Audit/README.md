@@ -79,10 +79,23 @@ SQL results were executed and validated in SQLite against the simulated dataset.
 
 ## Project Documentation
 
-- Professional audit report
-- SQL database setup and audit queries
-- SQL execution screenshots
-- AI-assisted SQL prompts
+### Professional Audit Report
+- [Workforce Identity Governance & Access Compliance Audit (PDF)](Workforce_Identity_Governance_Audit.pdf)
+
+### SQL Scripts
+- [01 - Database Setup](SQL/01_database_setup.sql)
+- [02 - Database Validation](SQL/02_database_validation.sql)
+- [03 - Offboarding Compliance Audit](SQL/03_offboarding_audit.sql)
+- [04 - RBAC Compliance Audit](SQL/04_rbac_compliance_audit.sql)
+
+### Audit Evidence
+- [Database Validation](Screenshots/01_database_validation.png)
+- [Offboarding Audit Results](Screenshots/02_offboarding_audit.png)
+- [RBAC Compliance Audit Results](Screenshots/03_rbac_compliance_audit.png)
+
+### AI-Assisted Methodology
+- [AI Prompts and Human Validation](AI-Prompts/AI_Assisted_SQL_Prompts.md)
+
 
 ## Skills Demonstrated
 
